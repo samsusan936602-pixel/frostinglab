@@ -3,6 +3,8 @@ import { products } from "@/lib/data/products";
 import { categories } from "@/config/site";
 import { siteConfig } from "@/config/site";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url;
   const now = new Date();

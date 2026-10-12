@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useCartStore } from "@/lib/store";
+import { useCartStore, useToastStore } from "@/lib/store";
 import { formatPrice } from "@/lib/utils";
 import { siteConfig } from "@/config/site";
 import { createCheckoutSession } from "@/lib/api";
@@ -14,6 +14,7 @@ import PaymentIcons from "@/components/payment/PaymentIcons";
 export default function CheckoutPage() {
   const { items, cartTotal, clearCart } = useCartStore();
   const router = useRouter();
+  const addToast = useToastStore((s) => s.addToast);
   const [step, setStep] = useState(1);
   const [loading, setLoading] = useState(false);
 
@@ -42,6 +43,8 @@ export default function CheckoutPage() {
     if (result.success && result.orderId) {
       clearCart();
       router.push(`/checkout/confirmation?orderId=${result.orderId}`);
+    } else {
+      addToast(result.error || "Unable to place your order. Please try again later.", "error");
     }
   };
 

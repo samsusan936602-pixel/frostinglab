@@ -16,9 +16,11 @@ export default function Footer() {
               {siteConfig.description}
             </p>
             <p className="text-xs text-frost/50">
-              {siteConfig.company.name}
+              Operated by {siteConfig.company.name}
               <br />
               {siteConfig.company.address}
+              <br />
+              Utah registration: {siteConfig.company.registrationNumber}
             </p>
           </div>
 

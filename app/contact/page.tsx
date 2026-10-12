@@ -4,7 +4,7 @@ import { useState } from "react";
 import { contactSupport } from "@/lib/api";
 import { useToastStore } from "@/lib/store";
 import { siteConfig } from "@/config/site";
-import { Mail, MapPin, Clock, Send } from "lucide-react";
+import { Building2, MapPin, UserRound, Send } from "lucide-react";
 export default function ContactPage() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -23,7 +23,7 @@ export default function ContactPage() {
       setEmail("");
       setMessage("");
     } else {
-      addToast("Failed to send message. Please try again.", "error");
+      addToast(result.error || "Failed to send message. Please try again.", "error");
     }
   };
 
@@ -44,11 +44,11 @@ export default function ContactPage() {
             <div className="space-y-4">
               <div className="flex items-start gap-3">
                 <div className="flex-shrink-0 w-10 h-10 bg-berry/10 rounded-lg flex items-center justify-center">
-                  <Mail className="h-5 w-5 text-berry" />
+                  <Building2 className="h-5 w-5 text-berry" />
                 </div>
                 <div>
-                  <p className="font-semibold text-cocoa">Email</p>
-                  <p className="text-sm text-stone">{siteConfig.company.email}</p>
+                  <p className="font-semibold text-cocoa">Company</p>
+                  <p className="text-sm text-stone">{siteConfig.company.name}</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">
@@ -62,14 +62,18 @@ export default function ContactPage() {
               </div>
               <div className="flex items-start gap-3">
                 <div className="flex-shrink-0 w-10 h-10 bg-berry/10 rounded-lg flex items-center justify-center">
-                  <Clock className="h-5 w-5 text-berry" />
+                  <UserRound className="h-5 w-5 text-berry" />
                 </div>
                 <div>
-                  <p className="font-semibold text-cocoa">Business Hours</p>
-                  <p className="text-sm text-stone">Monday - Friday, 9:00 AM - 5:00 PM EST</p>
+                  <p className="font-semibold text-cocoa">Company Contact</p>
+                  <p className="text-sm text-stone">{siteConfig.company.contactPerson} ({siteConfig.company.designation})</p>
                 </div>
               </div>
             </div>
+            <dl className="mt-6 space-y-3 text-sm text-stone">
+              <div><dt className="font-semibold text-cocoa">Utah registration number</dt><dd>{siteConfig.company.registrationNumber}</dd></div>
+              <div><dt className="font-semibold text-cocoa">Federal EIN</dt><dd>{siteConfig.company.ein}</dd></div>
+            </dl>
           </div>
 
           {/* Form */}

@@ -12,7 +12,7 @@ export default function TermsPage() {
       <div className="bg-vanilla py-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h1 className="text-display text-4xl font-bold text-cocoa">Terms of Service</h1>
-          <p className="text-stone mt-2">Last updated: January 1, 2025</p>
+          <p className="text-stone mt-2">Last updated: October 8, 2026</p>
         </div>
       </div>
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
@@ -73,7 +73,7 @@ export default function TermsPage() {
           <strong>Class Action Waiver:</strong> You and {siteConfig.company.name} agree that each party may bring claims against the other only in an individual capacity and not as a plaintiff or class member in any purported class, collective, or representative proceeding. All claims must be brought in the party's individual capacity.
         </p>
         <p className="text-stone mt-2">
-          <strong>Opt-Out Right:</strong> You have the right to opt out of arbitration by sending written notice to {siteConfig.company.email} within 30 days of your first use of the website.
+          <strong>Opt-Out Right:</strong> You have the right to opt out of arbitration by sending written notice to {siteConfig.company.address} within 30 days of your first use of the website.
         </p>
 
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Governing Law</h2>
@@ -89,8 +89,7 @@ export default function TermsPage() {
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Contact Us</h2>
         <p className="text-stone mt-2">
           {siteConfig.company.name}<br />
-          {siteConfig.company.address}<br />
-          Email: {siteConfig.company.email}
+          {siteConfig.company.address}
         </p>
       </div>
     </div>

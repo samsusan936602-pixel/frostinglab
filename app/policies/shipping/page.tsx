@@ -12,7 +12,7 @@ export default function ShippingPolicyPage() {
       <div className="bg-vanilla py-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h1 className="text-display text-4xl font-bold text-cocoa">Shipping Policy</h1>
-          <p className="text-stone mt-2">Last updated: January 1, 2025</p>
+          <p className="text-stone mt-2">Last updated: October 8, 2026</p>
         </div>
       </div>
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12 prose prose-stone">
@@ -64,19 +64,18 @@ export default function ShippingPolicyPage() {
 
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Damaged or Lost Packages</h2>
         <p className="text-stone">
-          If your package arrives damaged or is lost in transit, please contact us at {siteConfig.company.email} within 7 days of the expected delivery date. We will work with the carrier to resolve the issue and ensure you receive your order.
+          If your package arrives damaged or is lost in transit, please contact us at {siteConfig.company.address} within 7 days of the expected delivery date. We will work with the carrier to resolve the issue and ensure you receive your order.
         </p>
 
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Incorrect Address</h2>
         <p className="text-stone">
-          Please ensure your shipping address is correct at checkout. We are not responsible for packages delivered to an incorrect address provided by the customer. If you need to update your address, please contact us immediately at {siteConfig.company.email}.
+          Please ensure your shipping address is correct at checkout. We are not responsible for packages delivered to an incorrect address provided by the customer. If you need to update your address, please contact us immediately at {siteConfig.company.address}.
         </p>
 
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Contact Us</h2>
         <p className="text-stone">
           {siteConfig.company.name}<br />
-          {siteConfig.company.address}<br />
-          Email: {siteConfig.company.email}
+          {siteConfig.company.address}
         </p>
       </div>
     </div>

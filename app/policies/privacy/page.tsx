@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
       <div className="bg-vanilla py-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h1 className="text-display text-4xl font-bold text-cocoa">Privacy Policy</h1>
-          <p className="text-stone mt-2">Last updated: January 1, 2025</p>
+          <p className="text-stone mt-2">Last updated: October 8, 2026</p>
         </div>
       </div>
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
           <li><strong>Right to Non-Discrimination:</strong> We will not discriminate against you for exercising your privacy rights.</li>
         </ul>
         <p className="text-stone mt-4">
-          To exercise any of these rights, please contact us at {siteConfig.company.email}.
+          To exercise any of these rights, please contact us at {siteConfig.company.address}.
         </p>
 
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Do Not Sell My Personal Information</h2>
@@ -95,8 +95,7 @@ export default function PrivacyPolicyPage() {
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Contact Us</h2>
         <p className="text-stone mt-2">
           {siteConfig.company.name}<br />
-          {siteConfig.company.address}<br />
-          Email: {siteConfig.company.email}
+          {siteConfig.company.address}
         </p>
       </div>
     </div>

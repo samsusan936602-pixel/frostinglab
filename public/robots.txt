@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://frostinglab.com/sitemap.xml
+Sitemap: https://shunvorlixinc.com/sitemap.xml

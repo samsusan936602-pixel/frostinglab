@@ -8,6 +8,7 @@ import PaymentIcons from "@/components/payment/PaymentIcons";
 import { siteConfig } from "@/config/site";
 import { Truck, ShieldCheck, RotateCcw, Sparkles, ArrowRight } from "lucide-react";
 import Link from "next/link";
+import NewsletterForm from "@/components/ui/NewsletterForm";
 import { formatPrice } from "@/lib/utils";
 
 export default function HomePage() {
@@ -258,17 +259,7 @@ export default function HomePage() {
             <p className="text-stone mb-6">
               Subscribe to our newsletter for exclusive deals, baking tips, and new product alerts.
             </p>
-            <form className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-              <input
-                type="email"
-                placeholder="Enter your email"
-                className="input-field flex-1"
-                required
-              />
-              <button type="submit" className="btn-primary justify-center">
-                Subscribe
-              </button>
-            </form>
+            <NewsletterForm />
             <p className="text-xs text-stone mt-4">
               By subscribing, you agree to our{" "}
               <Link href="/policies/privacy" className="underline hover:text-berry">Privacy Policy</Link>

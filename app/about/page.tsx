@@ -76,6 +76,30 @@ export default function AboutPage() {
         </div>
 
         <FadeIn>
+          <section className="bg-vanilla rounded-2xl p-6 sm:p-8 mb-16">
+            <h2 className="text-display text-3xl font-bold text-cocoa mb-3">Company Information</h2>
+            <p className="text-stone mb-6">{siteConfig.name} is operated by {siteConfig.company.name}.</p>
+            <dl className="grid sm:grid-cols-2 gap-6 text-sm">
+              {[
+                ["Legal company name", siteConfig.company.name],
+                ["Company contact", siteConfig.company.contactPerson],
+                ["Designation", siteConfig.company.designation],
+                ["Entity type", siteConfig.company.entityType],
+                ["Utah registration number", siteConfig.company.registrationNumber],
+                ["Federal EIN", siteConfig.company.ein],
+                ["Registered date", siteConfig.company.registeredDate],
+                ["Principal office address", siteConfig.company.address],
+              ].map(([label, value]) => (
+                <div key={label}>
+                  <dt className="font-semibold text-cocoa mb-1">{label}</dt>
+                  <dd className="text-stone break-words">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        </FadeIn>
+
+        <FadeIn>
           <div className="bg-cocoa rounded-2xl p-8 text-center text-frost">
             <h2 className="text-display text-3xl font-bold mb-4">Ready to Start Baking?</h2>
             <p className="text-frost/70 mb-6">Explore our full collection of premium baking tools.</p>

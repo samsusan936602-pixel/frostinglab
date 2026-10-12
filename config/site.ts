@@ -3,14 +3,18 @@ import { Category } from "@/lib/types";
 export const siteConfig = {
   name: "FrostingLab",
   shortName: "FrostingLab",
-  url: "https://frostinglab.com",
+  url: "https://shunvorlixinc.com",
   description:
     "Premium baking and cake decorating tools for home bakers and professionals. Piping tools, cake turntables, molds, cookie cutters and more.",
   company: {
-    name: "FrostingLab LLC",
-    address: "1234 Bakery Lane, Wilmington, DE 19801",
-    email: "support@frostinglab.com",
-    phone: "[Placeholder — Deploy before use]",
+    name: "SHUN VORLIX INC",
+    address: "224 S 200 W STE 400, SALT LAKE CITY, UT 84101",
+    contactPerson: "SHUNTIAN NING",
+    designation: "MM",
+    registrationNumber: "14743310-0142",
+    ein: "43-2124126",
+    entityType: "Domestic Business Corporation",
+    registeredDate: "September 29, 2026",
   },
   shipping: {
     freeThreshold: 50,

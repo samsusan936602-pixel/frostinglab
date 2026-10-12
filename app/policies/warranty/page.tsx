@@ -12,7 +12,7 @@ export default function WarrantyPolicyPage() {
       <div className="bg-vanilla py-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h1 className="text-display text-4xl font-bold text-cocoa">Warranty Policy</h1>
-          <p className="text-stone mt-2">Last updated: January 1, 2025</p>
+          <p className="text-stone mt-2">Last updated: October 8, 2026</p>
         </div>
       </div>
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
@@ -63,7 +63,7 @@ export default function WarrantyPolicyPage() {
 
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">How to File a Warranty Claim</h2>
         <ol className="list-decimal pl-6 text-stone mt-2 space-y-2">
-          <li>Contact us at {siteConfig.company.email} with your order number and a description of the defect.</li>
+          <li>Contact us at {siteConfig.company.address} with your order number and a description of the defect.</li>
           <li>Provide photos or videos showing the defect.</li>
           <li>If approved, we will provide a return shipping label.</li>
           <li>Once we receive and verify the defective item, we will send a replacement or issue a refund.</li>
@@ -77,8 +77,7 @@ export default function WarrantyPolicyPage() {
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Contact Us</h2>
         <p className="text-stone mt-2">
           {siteConfig.company.name}<br />
-          {siteConfig.company.address}<br />
-          Email: {siteConfig.company.email}
+          {siteConfig.company.address}
         </p>
       </div>
     </div>

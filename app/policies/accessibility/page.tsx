@@ -12,7 +12,7 @@ export default function AccessibilityPage() {
       <div className="bg-vanilla py-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h1 className="text-display text-4xl font-bold text-cocoa">Accessibility Statement</h1>
-          <p className="text-stone mt-2">Last updated: January 1, 2025</p>
+          <p className="text-stone mt-2">Last updated: October 8, 2026</p>
         </div>
       </div>
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
@@ -46,7 +46,7 @@ export default function AccessibilityPage() {
 
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Feedback and Assistance</h2>
         <p className="text-stone mt-2">
-          If you encounter any accessibility barriers on our website or have suggestions for improvement, please contact us at {siteConfig.company.email}. We take your feedback seriously and will make every reasonable effort to address accessibility issues promptly.
+          If you encounter any accessibility barriers on our website or have suggestions for improvement, please contact us at {siteConfig.company.address}. We take your feedback seriously and will make every reasonable effort to address accessibility issues promptly.
         </p>
         <p className="text-stone mt-2">
           If you need assistance placing an order or accessing any part of our website, our customer support team is available to help. Please contact us and we will provide assistance in an alternative format where possible.
@@ -60,8 +60,7 @@ export default function AccessibilityPage() {
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Contact Us</h2>
         <p className="text-stone mt-2">
           {siteConfig.company.name}<br />
-          {siteConfig.company.address}<br />
-          Email: {siteConfig.company.email}
+          {siteConfig.company.address}
         </p>
       </div>
     </div>

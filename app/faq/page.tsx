@@ -31,7 +31,7 @@ export default function FAQPage() {
     },
     {
       q: "Can I cancel my order?",
-      a: "Orders can be cancelled if the request is made before the order has shipped. Contact us immediately at " + siteConfig.company.email + " to request a cancellation.",
+      a: "Orders can be cancelled if the request is made before the order has shipped. Contact us immediately at " + siteConfig.company.address + " to request a cancellation.",
     },
     {
       q: "Do you ship internationally?",

@@ -12,7 +12,7 @@ export default function RefundPolicyPage() {
       <div className="bg-vanilla py-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h1 className="text-display text-4xl font-bold text-cocoa">Refund Policy</h1>
-          <p className="text-stone mt-2">Last updated: January 1, 2025</p>
+          <p className="text-stone mt-2">Last updated: October 8, 2026</p>
         </div>
       </div>
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
@@ -41,7 +41,7 @@ export default function RefundPolicyPage() {
 
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Order Cancellations</h2>
         <p className="text-stone mt-2">
-          Orders can be cancelled free of charge if the request is made before the order has shipped. Once an order has shipped, it must be returned following our Returns Policy. To cancel an order, contact us immediately at {siteConfig.company.email}.
+          Orders can be cancelled free of charge if the request is made before the order has shipped. Once an order has shipped, it must be returned following our Returns Policy. To cancel an order, contact us immediately at {siteConfig.company.address}.
         </p>
 
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Late or Missing Refunds</h2>
@@ -51,14 +51,13 @@ export default function RefundPolicyPage() {
         <ol className="list-decimal pl-6 text-stone mt-2 space-y-1">
           <li>Check your bank account or credit card statement first.</li>
           <li>Contact your bank or credit card company — processing times vary.</li>
-          <li>If you have done all of the above and still have not received your refund, contact us at {siteConfig.company.email}.</li>
+          <li>If you have done all of the above and still have not received your refund, contact us at {siteConfig.company.address}.</li>
         </ol>
 
         <h2 className="text-display text-2xl font-bold text-cocoa mt-8">Contact Us</h2>
         <p className="text-stone mt-2">
           {siteConfig.company.name}<br />
-          {siteConfig.company.address}<br />
-          Email: {siteConfig.company.email}
+          {siteConfig.company.address}
         </p>
       </div>
     </div>
