@@ -1,0 +1,11 @@
+Backup captured before removing the local checkout on October 12, 2026 (Asia/Shanghai).
+
+Source code, assets, lockfile, latest local changes and Cloudflare Pages configuration are preserved in this commit. static-out.zip preserves the existing local static export exactly; it was not rebuilt and is not a verification of the currently deployed server version. SHA256SUMS.txt records its checksum.
+
+Restore source: git clone https://github.com/samsusan936602-pixel/frostinglab.git
+Install: npm ci
+Build static site: npx next build --webpack
+Deployment configuration: wrangler.jsonc, Pages project shunvorlixinc, output directory out.
+Configured site URL: https://shunvorlixinc.com
+
+Credentials remain local and are not included. Dependencies, build caches and browser logs are intentionally omitted. A direct server edit requires source code on that server; the local configuration only establishes a static Cloudflare Pages deployment. GitHub changes require a build and deployment to update the live site.
